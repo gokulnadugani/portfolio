@@ -1,0 +1,197 @@
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>N.GOKUL | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7f7f7;
+      scroll-behavior: smooth;
+    }
+
+    .header {
+      background: url('gokul3.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .header img {
+      border-radius: 50%;
+      width: 130px;
+      height: 130px;
+      object-fit: cover;
+      border: 5px solid white;
+      background-color: white;
+    }
+
+    .nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .nav a.active {
+      color: #00c853;
+    }
+
+    .container {
+      padding: 30px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #0072ff;
+    }
+
+    .flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .column {
+      width: 45%;
+      margin-top: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .contact {
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00c853;
+      color: white;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      .column {
+        width: 100%;
+      }
+
+      .nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .nav a {
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <img src="gokul.jpg" alt="N.GOKUL" />
+    <h1>N.GOKUL</h1>
+    <p>Degree:B.Com(Computr Application)</p>
+      <p>Web Developer | Designer | Programmer</p>
+  </div>
+
+  <div class="nav">
+    <a class="tablink active" onclick="showSection('about')">About</a>
+    <a class="tablink" onclick="showSection('skills')">Skills</a>
+    <a class="tablink" onclick="showSection('projects')">Projects</a>
+    <a class="tablink" onclick="showSection('contact')">Contact</a>
+  </div>
+
+  <div class="container">
+    <section id="about" class="section active">
+      <h2>About Me</h2>
+      <p>I am a passionate Full Stack Developer with expertise in HTML, CSS, JavaScript, and MySQL.
+      I enjoy creating responsive and user-friendly web applications with strong backend integration.
+      I love solving problems, building efficient systems, and continuously learning new technologies.</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+        <li>MY SQL</li>
+        <li>EXCEL</li>
+      </ul>
+    
+     <div class="languages">
+        <h2>Languages</h2>
+        <ul>
+        <li>TAMIL - 100%</li>
+        <li>ENGLISH - 75%</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Portfolio Website:</strong> Designed using HTML, CSS, and JS to showcase my skills and resume.</li>
+        <!-- <li><strong>Student Management System:</strong> Java + MySQL based app to manage students and their data.</li> -->
+      </ul>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p>Email📧 : fradugokuuln@gmail.com</p>
+      <p>Phone📞 : +91-7358817222</p>
+      <P>Location📍: kasi talkies jafferkhanpet pillayar kovil street,<br> chennai-6300078.</P>
+      <a href="mailto:fradugokuuln@gmail.com" class="btn">Say Hi</a>
+    </section>
+  </div>
+
+  
+
+  <script>
+    function showSection(id) {
+      // Hide all sections
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(section => section.classList.remove('active'));
+
+      // Remove active class from all buttons
+      const tabs = document.querySelectorAll('.tablink');
+      tabs.forEach(tab => tab.classList.remove('active'));
+
+      // Show selected section and highlight nav
+      document.getElementById(id).classList.add('active');
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>  
